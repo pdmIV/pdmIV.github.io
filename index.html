@@ -7,9 +7,21 @@
 <meta name="description" content="Peter D. Mora IV, Brown University computer science senior and Space Force ROTC cadet. Projects, experience, Hack The Box results and writing.">
 <title>Peter D. Mora IV | The College Hill Edition</title>
 <link rel="preload" href="assets/Chomsky.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="paper.css">
+<link rel="stylesheet" href="paper.css?v=ink">
 </head>
 <body id="front">
+<!-- Convert the engravings' light areas to transparent paper and preserve fine ink strokes. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+  <defs>
+    <filter id="print-ink" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+      <feColorMatrix type="matrix" values="
+        0 0 0 0 .067
+        0 0 0 0 .051
+        0 0 0 0 .031
+        -.23 -.77 -.08 1.03 0"/>
+    </filter>
+  </defs>
+</svg>
 <a href="#main" class="skip">Skip to the front page</a>
 <header>
   <div class="mast">
@@ -35,7 +47,7 @@
       <div class="profiles"><a href="https://www.linkedin.com/in/peter-mora-iv/">LinkedIn</a><span aria-hidden="true">·</span><a href="https://github.com/pdmIV">GitHub</a></div>
     </div>
     <figure>
-      <img src="assets/college-hill.webp" width="1536" height="1024" fetchpriority="high" alt="An engraving-style illustration of students walking among elms toward a brick college building with a cupola.">
+      <img style="filter:url(#print-ink)" src="assets/college-hill.webp" width="1536" height="1024" fetchpriority="high" alt="An engraving-style illustration of students walking among elms toward a brick college building with a cupola.">
       <figcaption>College Hill, Providence, Rhode Island</figcaption>
     </figure>
     <aside aria-labelledby="issue">
@@ -62,7 +74,7 @@
       </article>
       <article id="ignite">
         <div class="caps rubric">MIT Lincoln Laboratory · Research</div>
-        <div class="insignia">
+        <div class="insignia" style="filter:url(#print-ink)">
         <img src="assets/socom.webp" width="560" height="659" alt="Engraved illustration of the United States Special Operations Command insignia">
         <svg class="lettering" viewBox="0 0 1156 1360" aria-hidden="true">
           <defs>
